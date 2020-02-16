@@ -1,3 +1,11 @@
+# 12/02/2020
+
+Se debe tomar en cuenta la capacidad de memoria y pensamiento del dispositivo 
+
+### Los sistemas operativos:
+
+Encargados de administrar  los  recursos. Software que opera sobre el hardware.
+
 
 # 14/02/2019
 
