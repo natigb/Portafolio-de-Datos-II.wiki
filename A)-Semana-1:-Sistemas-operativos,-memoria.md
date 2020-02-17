@@ -2,10 +2,23 @@
 
 Se debe tomar en cuenta la capacidad de memoria y pensamiento del dispositivo 
 
-### Los sistemas operativos:
+## Los sistemas operativos:
 
-Encargados de administrar  los  recursos. Software que opera sobre el hardware.
+Encargados de administrar  los  recursos. Software que opera sobre el hardware. El sistema operativo:
 
+- Administra los recursos de la máquina. La memoria se accede de forma secuencial, los procesadores si se pueden acceder de forma simultanea dependiendo de la cantidad de núcleos y el SO  asigna a cual núcleo le va a asignar el proceso. La computadora no puede operar sin el SO.
+- Provee un API para los desarrolladores para abstraer los recursos. El programa llama a una función proporcionada por el API sel SO. Si se quiere construir un driver se necesitan llamar las funciones del sistema operativos.
+
+Las funciones principales del sistema operativo son:
+
+- Process management
+- Memory management
+- File and Disk management
+- I/O management
+
+## Administración de memoria
+
+Hay diferentes esquemas. Va desde no administrarla del todo hasta una memoria virtual
 
 # 14/02/2019
 
@@ -91,6 +104,7 @@ El heap crece hacia arriba y el stack hacia abajo. No se pueden cruzar.
     - calloc
 
 ![malloc vs calloc](https://image.slidesharecdn.com/ponters-150227093928-conversion-gate01/95/ponters-26-638.jpg?cb=1425051629)
+
     - realloc: Mover info de un lado a otro
     - free: Liberar memoria
 
