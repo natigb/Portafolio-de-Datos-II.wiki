@@ -20,7 +20,7 @@ Las funciones principales del sistema operativo son:
 
 Hay diferentes esquemas. Va desde no administrarla del todo hasta una memoria virtual
 
-# 14/02/2019
+# 14/02/2020
 
 ### Esquemas de administración de memoria:
 
