@@ -100,3 +100,7 @@ Un puntero es una referencia a la memoria
 * Un puntero guarda la posición de memoria, una referencia a un valor.
 
 Un puntero es un tipo especial de dato. Se declara con un asterisco (int*, double*, etc) y se le debe declarar cuanta memoria se le va a asignar. El puntero necesita el mismo espacio que un entero. Para asignar un valor al puntero se utiliza "&" y para obtener el valor apuntado por el puntero se utiliza "*"
+
+`int foo = 10;`
+
+`int *foo_ptr = &foo;`
