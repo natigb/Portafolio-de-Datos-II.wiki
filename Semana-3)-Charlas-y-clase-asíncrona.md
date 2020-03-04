@@ -99,25 +99,31 @@ No todos los operadores se pueden sobrecargan, existen excepciones:
 * Conditional Operator ?:
 * Class member access operator with .operator and .*operator
 
-EJemplo de codigo de operador unitario:
-[Binary operator overloading](https://www.youtube.com/watch?v=7QVvV-dkyvE)
 
-[Shallow and deep copy](https://www.youtube.com/watch?v=C_nLA3hfw8E)
+### [Binary operator overloading](https://www.youtube.com/watch?v=7QVvV-dkyvE)
 
-[Paso por valor y por referencia](https://www.youtube.com/watch?v=ErMKBh1pobg)
+Se utilizan cuando por ejemplo se quieren multiplicar 2 objetos.
 
-[Arrays](https://www.youtube.com/watch?v=IxFChpxFztg)
+### [Shallow and deep copy](https://www.youtube.com/watch?v=C_nLA3hfw8E)
 
-[Void o puntero genérico](https://www.youtube.com/watch?v=77s9vqrTOwg)
+Se utiliza cuando se le quiere asignar el valor de un objeto a otro objeto de la misma clase. Se hace un constructor de copia
 
-[Comentarios](https://www.youtube.com/watch?v=adwZupCx0Gg)
 
-[Clases y objetos 1](https://www.youtube.com/watch?v=WHj_PlkB9gk)
 
-[Clases y objetos 2](https://www.youtube.com/watch?v=4drAhgFroKc)
+### [Paso por valor y por referencia](https://www.youtube.com/watch?v=ErMKBh1pobg)
 
-[Clases y objetos 3](https://www.youtube.com/watch?v=L0TfYL9l868)
+### [Arrays](https://www.youtube.com/watch?v=IxFChpxFztg)
 
-[Clases y objetos 4](https://www.youtube.com/watch?v=Q6AGkTA-mrA)
+### [Void o puntero genérico](https://www.youtube.com/watch?v=77s9vqrTOwg)
 
-[Clases y objetos 5](https://www.youtube.com/watch?v=3hn4yleAokw)
+### [Comentarios](https://www.youtube.com/watch?v=adwZupCx0Gg)
+
+### [Clases y objetos 1](https://www.youtube.com/watch?v=WHj_PlkB9gk)
+
+### [Clases y objetos 2](https://www.youtube.com/watch?v=4drAhgFroKc)
+
+### [Clases y objetos 3](https://www.youtube.com/watch?v=L0TfYL9l868)
+
+### [Clases y objetos 4](https://www.youtube.com/watch?v=Q6AGkTA-mrA)
+
+### [Clases y objetos 5](https://www.youtube.com/watch?v=3hn4yleAokw)
