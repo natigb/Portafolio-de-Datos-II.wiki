@@ -106,8 +106,7 @@ La sobrecarga es una clase con métodos que tiene el mismo nombre pero diferente
 
 La sobreescritura es cuando el padre y el hijo tienen la un método con el mismo nombre y parámetros pero el hijo tiene una forma diferente de implementarlo.
 
-El polimorfismo es cuando 2 clases ejecutan la misma acción pero de forma diferente. La asociación dinámica permite 
-
+El polimorfismo es cuando 2 clases ejecutan la misma acción pero de forma diferente. Se utiliza asociación dinámica que permite sustituir objetos con interfaces idénticas entre ellos en tiempo de ejecución. 
 
 
 
