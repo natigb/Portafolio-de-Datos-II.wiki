@@ -1,3 +1,7 @@
+# 6/5/2020
+
+Repaso
+
 # 8/5/2020
 
 Repaso de UML
@@ -80,3 +84,11 @@ Categorías: **cuadro de la presentación**
 
 - Patrones de creación:Se enfocan en encapsular. 
     - Builder: 
+
+- Patrones estructurales: Se relacionan con la composición de clases y objetos.
+    - Facade: 
+    - Adapter:
+
+- Patrones de comportamiento
+    - Observer:
+
