@@ -44,6 +44,82 @@ Tiene muchos tipos: instalación, compatibilidad, regresión, seguridad.
 También se aplican en distintos niveles: 
 * Prueba de unidad: De caja blanca
 
+# 15/05/2020
+
+## Que es un algoritmo
+
+Una serie de pasos finitos de intrucciones precisas que buscan resolver un problema. Es un conjuto de operaciones efectivas y no ambiguas. Se puede representar con un diagrama de flujo, con código, con pseudocódigo. Se puede medir por velocidad de ejecución o que tantos recursos consume (memoria, procesamiento y almacenamiento).
+
+**Un algoritmo es:**
+
+- Finito: Termina 
+- Definitivo: Cada paso es preciso  no hay ambiguedad
+- Tiene un input
+- Output
+- Efectivo: cumple su propósito
+- Deterministicos/unico: Siempre con la misma entrada produce la misma salida
+
+**¿Que es el analisis de un algoritmo?** Un método para estimar los recursos que consume un algoritmo. Se analizan para:
+- Clasificarlos segun rendimiento o según tareas que resuelven
+- Predecir desempeño, comparar algoritmos o afinar parámetros.
+- Para entender y mejorar implementaciones y algoritmos.
+
+**Factores que afectan los algoritmos (Run Time):**
+
+- Hardaware(CPU, memoria y disco duro)
+- Compilador
+- Lenguaje de programación
+- Sistema operativo
+- Programador
+- Tamaño de la entrada
+- Las aplicaciones que están corriendo en la computadora
+
+**¿Como medir que tan bueno es un algoritmo?** El tiempo en que dura ejecutandose. 
+
+**¿Como comparar 2 algoritmos?** En la misma computadora con la misma carga
+
+** Caracteristicas **
+- Time (CPU)
+- Space (Memoria)
+- Ancho de banda
+- Espacio en disco
+- Perifericos
+- Cualquier otro recurso
+
+** Buenas y malas medidas: **
+
+- Empírico: benchmark(comparar con uno que ya existe)
+- Simulaciones: datos simulados y casos de prueba
+- Analítico: modelo matemático (tiempo y espacio)
+
+### Best approach: Complejidad computacional: En funcion de tiempo y memoria.
+
+### 1. Time complexity:
+Clasifica el tiempo que tarda, representa ksgbk,ank.
+
+**¿Que es el tiempo?** El real, el del CPU, numero de instrucciones ejecutadas.
+
+**Clock speed:** Frecuencia del CPU, medida en Herts o GHz, mayor frecuencia, mayor tasa de reloj (+ intrucciones en un ciclo de reloj)
+
+**CPU Perfomance:** ciclos por instruccion, instrucciones por ciclo, intrucciones por segundo, instrucciones elementales(tiempo constante) o complejas.
+
+Las intrucciones elementales siempre toman el mismo tiempo, la variable T depende del hardware y denota el tiempo que requiere ejecutar una instrucción. Ejemplos: operaciones arimeticas, logicas, bitwise (<<,>>), jumps (return, llamada a métodos), assignments, estructuras indexadas...
+
+## Big O 
+
+Una notación que expressa el tiempo computacional (complejidad) como el término en la funció que incrementa más rápido relativo al tamaño del problema.
+- Tiempo constante O(1):  asignar valor a variable, insertar en array
+
+- Tiempo logaritmico O(logn): for, búsqueda binaria, insertar o eliminar en heap de memoria
+
+- Tiempo lineal O(n): un loop se ejecuta n veces, si las intrucciones dentro es O(1) el del loop es N*O(1)
+
+- Tiempo logaritmico lineal O(n*logn): un log con un lineal, heap sort, merge sort
+
+- Tiempo cuadrático O(ne2): 2 lineales, busqueda en matriz, quicksort o insertion sort.
+
+
+
 
 
 
