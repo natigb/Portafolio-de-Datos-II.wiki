@@ -53,6 +53,5 @@ La forma más simple es cuando no hay obstáculos y solo se debe comparar el eje
 
 * Distance- First Search: 
 * Better heuristic: Basado en la menor distancia al target
-* A*: Preciso, rápido 
 
 
