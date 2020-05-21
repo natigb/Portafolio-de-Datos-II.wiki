@@ -1,0 +1,1 @@
+Repaso de semana 1 a 3 memoria y punteros
