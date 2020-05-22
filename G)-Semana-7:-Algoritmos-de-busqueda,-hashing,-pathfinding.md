@@ -54,4 +54,11 @@ La forma más simple es cuando no hay obstáculos y solo se debe comparar el eje
 * Distance- First Search: 
 * Better heuristic: Basado en la menor distancia al target
 
+### 22/05/2020
+
+* A*: Es un algoritmo preciso, rápido, uno de los más utilizados en juegos, es muy configurabe para el tipo de juego y mapa particular. Divide el area en celdas, las divide en walkable/unwalkable, El punto cetral de la celda es un nodo y se puede dividir el area en otra forma.
+
+Tiene la formula F=G+H, donde G es el costo para moverse de una celda al objetivo (Puede ser la diagonal con pitágoras) y H el costo de moverse de celda a celda. Para calcular H:
+    - Euclidian distance
+    - Manhattan distance
 
