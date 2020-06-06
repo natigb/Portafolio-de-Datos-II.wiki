@@ -9,7 +9,7 @@ Se realizan los siguientes ejercicios para entender el algoritmo A*
 
 ***
 
-### 29/05/2020
+# 29/05/2020
 
 ## Diseño de algoritmos
 
@@ -17,7 +17,7 @@ Un diseño es un plan o dibujo producido para ver las funciones de un objeto ant
 
 Antes de hacer cualquier cosa hay que planificar e interactuar con el usuarios. Hay que saber que es el propósito, planeamiento o intención que existe detrás de una acción, hecho o objeto.
 
-# Proceso de diseño de algoritmos.
+### Proceso de diseño de algoritmos.
 
 El proceso involucra varios pasos:
 
@@ -25,7 +25,7 @@ El proceso involucra varios pasos:
 - Diseñar un algoritmo para el problem
 - Analizar el algoritmo para verificar si es correcto y su eficiencia.
 
-# Tecnicas de diseño de algoritmo:
+### Tecnicas de diseño de algoritmo:
 
 - Divide y vencerás
 - Backtracking
@@ -49,7 +49,7 @@ Se divide el problema en partes,se resuelve el problema en cada parte y se combi
 - Naturalmente paralelo
 - Ejemplos: Binary search, merge sort, quick sort, strassen (multiplicar 2 matrices), Karatsuba(Multiplica 2 numeros muy grande con con números más pequeños),  backtracking.
 
-# Backtracking (Retroceso o vuelta atrás)
+### Backtracking (Retroceso o vuelta atrás)
 
 [Video de ejemplo](https://www.youtube.com/watch?v=H9HDZcqKRWg)
 
