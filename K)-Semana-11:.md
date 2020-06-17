@@ -9,6 +9,7 @@
 ### Algoritmos genéticos
 
 Se inspiran en el proceso evolutivo biologico y se basa en conceptpos como la seleccion natural, herencia genetica y mutaciones. Muchos de los principios se basna en la teoria de Darwin y lo impulsó Holland.
+
 * Son adaptativos, se da por repeticiones.
 * Representan ena explotacion inteligente de una busqueda aleatoria utilizada para resolver problemas de optimización
 * No es completamente aleatorio porque hace una busqueda historica para escoger.
@@ -34,23 +35,11 @@ Se inspiran en el proceso evolutivo biologico y se basa en conceptpos como la se
 
 Problema de la mochila con algoritmos geneticos:
 
-1-1-1-0-0-1-0-1-1-0-0--0--0--1--0--1
+Para seleccionar los padres:
 
-0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+- Roulete Wheel: Mas fitness más espacio en la ruleta.
 
-0 = don't choose this product
-1 = choose this product
-
-➔ Sweet Cookies
-➔ Apple
-➔ Integral Cookies
-➔ Hamburguer
-➔ Salad + Chicken
-➔ Chocolat Bar
-➔ Chicken and Rice
-➔ Rice and Beans + Eggs
-
-**Representación típica de soluciones:** Array de bits (Bit Vectors).
+ (Bit Vectors).
 
 
 
