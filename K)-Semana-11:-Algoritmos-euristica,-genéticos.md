@@ -39,7 +39,8 @@ Para seleccionar los padres:
 
 - Roulete Wheel: Mas fitness más espacio en la ruleta.
 
- (Bit Vectors).
+# 19/06/2020
+Problema de las reinas
 
 
 
