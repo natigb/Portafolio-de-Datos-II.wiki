@@ -78,7 +78,27 @@ La forma asincrona se pueden enviar varias solicitudes sin interferir
 
 **Toolkits:** Son un conjunto de herramientas de softwere o una biblioteca o colección de bibliotecas para llevar a cabo determinadas tareas o para un proposito particular.
 
-**Web Server:** Un servidor donde se puede alojar páginas, contenido web como html, xml, css y lo muestra con http.
+**Web Server:** Un servidor donde se puede alojar páginas, contenido web como html, xml, css y lo muestra con http. Paginas estáticas
 
-**Web application server:** Tiene la capacidad de ejecutar codigo en diferentes lenguajes y despliega los resultados de forma web.
+**Web application server:** Tiene la capacidad de ejecutar codigo en diferentes lenguajes y despliega los resultados de forma web. Contenido dinámico.
+
+- Una página web es un documento apto para vista www y un web browser
+- La pagina se escribe en HTML,XML,JS para que se pueda renderizar al usr
+- Se habla de paginas estáticas que no cambia a no ser que se edite 
+- Las páginas dinamica cambia el contenido segun la lógica. Se genera desde el server.
+
+
+- Una aplicacion web es software que se puede correr en un web browsre
+- Se compone de capas:
+    - UI Layer
+    - Logic Layer
+    - Data Layer
+- Se necesitan componentes:
+    - Browser
+    - DB Server
+    - Aplicacion de servidor como Tomcat
+
+**Web 1.0** paginas completas en el server se envian al browser
+
+**Web 2.0** da mas poder al browser, mayor funcionalidad de lado del cliente, usa Javascript, UI mas interactivo.
 
