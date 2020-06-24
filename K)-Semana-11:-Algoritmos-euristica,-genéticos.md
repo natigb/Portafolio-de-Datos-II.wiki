@@ -42,6 +42,6 @@ Para seleccionar los padres:
 # 19/06/2020
 Problema de las reinas
 
-
+[N Queen Problem](https://www.geeksforgeeks.org/n-queen-problem-backtracking-3/)
 
 
