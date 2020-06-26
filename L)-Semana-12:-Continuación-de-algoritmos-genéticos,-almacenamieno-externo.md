@@ -191,6 +191,31 @@ Tipos de archivos:
 - Regulares
 - Directorios
 - De caracter especial (de sistema o de drivers)
-- Bloques de archi
+- Bloques de archivo
 - Los archivos binarios (.exe)
 - Archivos de archivo (bibliotecas)
+
+Se pueden acceder de forma secuencial: Va leyendo byte por byte
+
+.
+
+.
+
+.
+
+Alocacion contigua: Todos los bloques de un archivo están a la par
+
+Alocacion de listas enlazadas: Mantiene los archivos en una lista enlazada de bloques.
+
+i- Nodes: usan 15 punteros, 12 para los bloques de datos y 13th ara los bloques indirecto el 14 ... La ventaja es que los i nodos estan en memoria cuando esta el archivo abierto
+
+Importante:
+- Hotspare
+- Rebuild drive
+- Raid Controler
+- Softwere Drive
+- Hardare Drive
+
+
+
+
