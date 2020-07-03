@@ -1,4 +1,4 @@
-# 26/06/2020
+# 24/06/2020
 
 ## Continuacion de algoritmos genéticos:
 
