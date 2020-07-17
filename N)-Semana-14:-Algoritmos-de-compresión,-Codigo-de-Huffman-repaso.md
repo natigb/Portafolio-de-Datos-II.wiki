@@ -1,4 +1,4 @@
-### 15/07/2020
+# 15/07/2020
 
 ## Algoritmos de Compresión
 
@@ -31,11 +31,24 @@ Permite que los  datos sean reconstruidos perfectamente.
 Ejemplos: Huffman, LZ77, LZ78 y LZW.
 
 
-***
 
 ## Huffman Code
 
 La idea es asignar codigos binarios lo más cortos posibles a los simbolos que ocurren con más frecuencia.
 
 
+***
 
+
+# 17/07/2020
+
+abfabcaecedba <- Al comprimir con Huffman
+
+- a = 11
+- b = 01
+- c = 101
+- d = 1000
+- e = 00
+- f = 1001
+
+Explicacion del proyecto III
