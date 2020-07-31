@@ -36,7 +36,6 @@ Donde:
 ## Bases de Datos
 
 
-[Mas información](https://www.tutorialspoint.com/Types-of-databases)
 
 Es un tipo de almacén de datos. Hay diferentes tipos:
 
@@ -50,3 +49,18 @@ Es un tipo de almacén de datos. Hay diferentes tipos:
 * En la nube: Puede ser de cualquier tipo solo estan en la nube
 * Orientada a objetos: Almacena información como objetos
 * Orientadas a grafos: Almacena grafos
+
+[Mas información](https://www.tutorialspoint.com/Types-of-databases)
+
+
+A una fila se le llama registro y a la columna datos (?)
+
+[Las más populares:](https://www.keycdn.com/blog/popular-databases)
+* MySQL
+* Oracle
+* PostgreSQL
+* MongoDB
+* MariaDB
+* DBS
+
+### SQL
