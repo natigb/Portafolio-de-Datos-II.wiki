@@ -113,7 +113,8 @@ CREATE TABLE REGION{
 
 A la par de Execute se debe seleccionar la base de datos en la que se está trabajando
 
-Luego de crear las tablas se deben meter os datos Population.sql:
+
+**Luego de crear las tablas se deben meter os datos Population.sql:**
 
 INSERT INTO REGION (Pais, Estado)
 
@@ -142,3 +143,36 @@ ALTER TABLE PACIENTE // Tengo la tabla paciente
 ADD CONSTRAINT PACIENTE_REGION_FK FOREIGN KEY(Region) //La restriccion es que cuando se inserta algo en paciente, debe existir en la tabla REGION.
 
 REFERENCES REGION(Id); //El atributo region hace referencia a el atributo id en la tabla region
+
+
+**Después se deben agregar funciones STOREPROCEDURES:**
+
+
+
+CREATE PROCEDURE GetMedicaciones(@idPaciente INT)
+
+AS
+
+SELECT Id, Nombre, CasaFarmaceutica, Paciente //Con * selecciona todo, este selecciona todos estas caracteristicas de
+
+FROM MEDICACION //esta tabla
+
+WHERE Paciente - @idPaciente //Compara el atributo paciente de la tabla con el id que se puso y lo muestra
+
+exec GetMedicaciones 68548954
+
+GO
+
+
+SELECT COUNT(PACIENTE.Estado) as RESULT FROM PACIENTE WHERE PACIENTE.Estado=2 //Para ver cuantas personas tienen ese estado, SUM los suma
+
+GO
+
+* SELECT COUNT(Cedula) AS TOTAL FROM Paciente //Cuenta la cantidad de cedulas en paciente (AS TOTAL es el nombre de la coluna)
+
+* SELECT SUM(Cedula) AS TOTAL FROM Paciente //Suma todas la cédulas de paciente
+
+* SELECT COUNT(Cedula) AS TOTAL FROM Paciente
+
+   WHERE Edad < 35 // Retorna todos los pacientes mayores a 35
+
