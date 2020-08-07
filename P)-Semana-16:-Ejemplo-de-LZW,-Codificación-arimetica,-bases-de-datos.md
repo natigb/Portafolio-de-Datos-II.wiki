@@ -35,6 +35,20 @@ Donde:
 
 ## Bases de Datos
 
+Grupo de entidades relacionadas entre si. 
+
+Una entidad seria como una clase y tiene atributos.
+
+* Modelo conceptual:
+
+En un mapa conceptual las entidades se respresentan con un rectángulo los circulos son atributos y los rombos crean una relación entre 2 entidades. Si tengo 2 entidades: paciente y medicación, relaciono la cédula del paciente con el id del medicamento y ttodas las relaciones tienen una cardinalidad(cuantas veces puede estar una entidad en otra): paciente puede tener un estado, un estado puede tener N pacientes. 
+
+Las entidades necesitan un identificador, si tengo 100 personas cada uno debe tener un id como la cédula para que sea único y específico a cada uno que es una llave primaria (atributo único que no se repite en una entidad)
+
+![](https://lh3.googleusercontent.com/proxy/_yGQIe3LLDyqWDisyTZ6fOXoR3ySq_fPLB77G666KLstAS39rlFPKjEhQOLHllNCFJw43P-cq9Y1ao25f-5ZF5I)
+
+* Modelo relacional: Se sabe quien referencia a quien 
+
 
 
 Es un tipo de almacén de datos. Hay diferentes tipos:
