@@ -49,7 +49,7 @@ Las entidades necesitan un identificador, si tengo 100 personas cada uno debe te
 
 * Modelo relacional: Se sabe quien referencia a quien 
 
-
+Las entidades son tablas, las columnas son los atributos y las filas son los pacientes
 
 Es un tipo de almacén de datos. Hay diferentes tipos:
 
@@ -77,4 +77,68 @@ A una fila se le llama registro y a la columna datos (?)
 * MariaDB
 * DBS
 
-### SQL
+### SQL Server
+
+El serever se crea solo. Comandos: 
+
+CREATE DATABASE "nombre": crear la base de datos
+
+Para crear las tablas (entidaddes):
+
+CREATE TABLE PACIENTE{
+
+    Cedula INT NOT NULL,
+
+    Nombre VARCHAR(15) NOT NULL,
+
+    Edad INT NOT NULL,
+
+    Region INT NOT NULL,
+
+    PRIMARY KEY (Cedula) // Si se ponen 2 primary keys entonces cada dato se puede repetir pero ambos no
+
+};
+
+CREATE TABLE REGION{
+
+    Id INT NOT NULL IDENTITY(1,1), //identity es para que crezca de uno en uno cada vez que se agrega otra region
+   
+    Pais VARCHAR(30) NOT NULL,
+
+    Estado VARCHAR(30) NOT NULL,
+
+    PRIMARY KEY (Id)
+
+};
+
+A la par de Execute se debe seleccionar la base de datos en la que se está trabajando
+
+Luego de crear las tablas se deben meter os datos Population.sql:
+
+INSERT INTO REGION (Pais, Estado)
+
+VALUES
+
+("Estados Unidos", "New York"),
+
+("Mexico", "DF"),
+
+("Rumania", "Bucarest");
+
+INSERT INTO PACIENTE (Cedula, Nombre, Edad, Region)
+
+VALUES
+
+(1234, "Nom Breuno", 15, 3),
+
+(1264, "Nom Bredos", 30, 2),
+
+(3264, "Nom Bretres", 40, 1);
+
+Ahora hace falta las referencias ALTERTABLE.sql:
+
+ALTER TABLE PACIENTE // Tengo la tabla paciente
+
+ADD CONSTRAINT PACIENTE_REGION_FK FOREIGN KEY(Region) //La restriccion es que cuando se inserta algo en paciente, debe existir en la tabla REGION.
+
+REFERENCES REGION(Id); //El atributo region hace referencia a el atributo id en la tabla region
