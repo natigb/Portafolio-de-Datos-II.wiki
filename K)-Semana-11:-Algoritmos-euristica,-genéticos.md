@@ -3,20 +3,22 @@
 ## Algoritmos de euristica
 * Encuentram soluciones que estan garantizadas a estar muy cerca de la optima
 * Se sacrifica la precisión por el funcionamiento
+* Tambien llamados algoritmos de apriximación
 * Ejemplos: algoritmos geneticos
 
 
 ### Algoritmos genéticos
 
-Se inspiran en el proceso evolutivo biologico y se basa en conceptpos como la seleccion natural, herencia genetica y mutaciones. Muchos de los principios se basna en la teoria de Darwin y lo impulsó Holland.
+Se inspiran en el proceso evolutivo biologico y se basa en conceptos como la seleccion natural, herencia genetica y mutaciones. Muchos de los principios se basna en la teoria de Darwin y lo impulsó John Henry Holland.
 
-* Son adaptativos, se da por repeticiones.
+* Son algoritmos de euristica adaptativos basados en seleccion natural y genética, se da por repeticiones.
 * Representan ena explotacion inteligente de una busqueda aleatoria utilizada para resolver problemas de optimización
 * No es completamente aleatorio porque hace una busqueda historica para escoger.
-
+* Utiliza técnicas inspiradas en el proceso evolutivo como herencia, mutacion, selección y recombnación.
 * Representación genetica del dominio de solucion
 * Funcion fitness para evaluar el dominio de solucion
 
+Algunos conceptos:
 1. Celda: Contiene cromosomas
 2. Cromosomas: Conjunto de genes
 3. Genotipo: Mezcla genetica
@@ -38,6 +40,21 @@ Problema de la mochila con algoritmos geneticos:
 Para seleccionar los padres:
 
 - Roulete Wheel: Mas fitness más espacio en la ruleta.
+
+Representación de soluciones:
+
+-> Bit Vectors:
+* Tipo especializado para trabajar con bit arrays(valores booleanos)
+* No hay desperdicio de espacio
+* Se trabaja con bytes para respresentar un bit array
+* Guardan espacio cuando se van a tranferir datos en la red. Uso eficiente de recursos.
+* Utilizaddo para compresión y ncriptación.
+
+-> Fitness
+* Se define sobre la representación genética
+* Mide la calidad de una solución
+* Define cuales soluciones tienen más probabilidad de sobrevivir y reproducirse
+ 
 
 # 19/06/2020
 Problema de las reinas
