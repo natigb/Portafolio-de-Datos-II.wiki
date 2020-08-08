@@ -81,7 +81,8 @@ Inventado en 1950 por Richard Bellman, matemático.
 Características:
 
 - Subestructura optima: Una solucion optima para un subproblema es una solución óptima a un problema más grande.
-- Se debe resolver el mismo subproblema varias veces.
+- Se debe resolver el mismo subproblema varias veces. 
+- La diferencia con la de divide y vencerás es que despues de computar una solución, se guarda y se puede reutilizar las soluciones y en divide y venceras todos los problemas son diferentes entre ellos.
 - Ejemplos: Fibonacci, Fibonacci con memoisación (Arriba hacia Abajo), Fibonacci Iterativo(Abajo hacia Arriba).
 
 
