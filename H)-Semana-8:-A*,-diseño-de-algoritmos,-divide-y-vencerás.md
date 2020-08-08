@@ -40,10 +40,10 @@ El proceso involucra varios pasos:
 
 Características
 
-Se divide el problema en partes,se resuelve el problema en cada parte y se combinan las soluciones y subproblemas.
+Se divide el problema en partes,se resuelve el problema recursivamente en cada parte y se combinan las soluciones de los subproblemas en una solución más grande.
 
 - Cuando el problema se hace mpas pequeño que no se recurse es el caso base
-- Problemas independientes
+- Subproblemas independientes
 - Recusivo
 - Eficiente
 - Naturalmente paralelo
@@ -65,10 +65,11 @@ Si uno hace algo y se topa con una luz roja no puede continuar entonces se retro
 
 **Caracteristicas:**
 
-- Eiminar posibilidades sistem+aticamente
+- Eiminar posibilidades sistematicamente
 - Encontrar algunas o todas las soluciones
 - Utilizado en lenguajes como Prolog
-- El backtrackin es recursivo.
+- El backtrackin es recursivo por naturaleza.
+- Ejemplos: Problema de las n reinas, the knights tour problem, mazes, coloring graph problem
 
 
 ## Programacion dinámica
