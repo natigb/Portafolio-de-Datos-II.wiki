@@ -24,11 +24,14 @@ Para calcular los límites:
 * Inferior= AI+(AS-AI)*NI
 * Superior= AI+(AS-AI)*NS
 
+* La de Jose: Nuevo Valor = NI+(NS-NI)*VO 
+
 Donde:
 * AI: Antiguo inferior
 * NI: Nuevo inferior
 * AS: Antiguo superior
 * NS: Nuevo superior
+* VO: Valor Original
 
 
 ***
